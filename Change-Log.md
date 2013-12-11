@@ -1,0 +1,12 @@
+**v0.5.1**
+* Initial Commit
+* **TODO**:
+ - RESTful API
+ - Cryptographic functions (Encode/Decode text with salt)
+* Basic Functionality:
+ - Hash type checker (based on RegEx)
+ - Encoding
+ - Reverse Decoding
+ - List of popular/last requests
+* Supported formats:
+MD2 · MD4 · MD5 · SHA1 · SHA224 · SHA256 · SHA384 · SHA512 · RIPEMD128 · RIPEMD160 · RIPEMD256 · RIPEMD320 · WHIRLPOOL · TIGER128,3 · TIGER160,3 · TIGER192,3 · TIGER128,4 · TIGER160,4 · TIGER192,4 · SNEFRU · SNEFRU256 · GOST · ADLER32 · CRC32 · CRC32B · FNV132 · FNV164 · JOAAT · HAVAL128,3 · HAVAL160,3 · HAVAL192,3 · HAVAL224,3 · HAVAL256,3 · HAVAL128,4 · HAVAL160,4 · HAVAL192,4 · HAVAL224,4 · HAVAL256,4 · HAVAL128,5 · HAVAL160,5 · HAVAL192,5 · HAVAL224,5 · HAVAL256,5 · MD5X2 · MD5X3 · MD5X4 · MD5X5
