@@ -1,3 +1,12 @@
+**v0.5.5**
+* Improvements in DB architecture
+ - Switch MySQL (table with popular and last requests) to MongoDB collection
+ - Enlarge PHP Caching for popular and last requests
+* Speed improvements MongoDB optimization
+* **TODO**:
+ - RESTful API
+ - Cryptographic functions (Encode/Decode text with salt)
+
 **v0.5.1**
 * Initial Commit
 * **TODO**:
