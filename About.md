@@ -25,7 +25,7 @@ That gives very high availability of any part of service.
 
 #####Encoding
 * String provided by user, or taken from open resource (dictionary, library), or even random generated string goes thru all supported hashing algorithms
-* Next we store string and it's hashes to PHP Cache, MySQL, MongoDB
+* Next we store string and it's hashes to PHP Cache, MongoDB
 
 #####Reverse Decoding
 * Search for string provided by user in next order:
