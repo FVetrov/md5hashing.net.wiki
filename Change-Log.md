@@ -1,3 +1,10 @@
+**v0.5.6**
+* Overall stability improvements
+* Added:
+ - [Cryptographic functions](http://md5hashing.net/crypto) (Encode/Decode text with salt)
+* **TODO**:
+ - RESTful API
+
 **v0.5.5**
 * Improvements in DB architecture
  - Switch MySQL (table with popular and last requests) to MongoDB collection
