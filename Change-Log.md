@@ -1,3 +1,10 @@
+**v0.6.2**
+* Overall performance improvements
+* Added:
+ - [Anonymous secure/crypto chat](http://md5hashing.net/crypto/chat)
+* **TODO**:
+ - RESTful API
+
 **v0.5.6**
 * Overall stability improvements
 * Added:
