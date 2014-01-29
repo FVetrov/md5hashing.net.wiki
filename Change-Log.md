@@ -1,3 +1,8 @@
+**v0.6.3**
+* Add mobile/phone support
+* **TODO**:
+ - RESTful API
+
 **v0.6.2**
 * Overall performance improvements
 * Added:
