@@ -1,3 +1,9 @@
+**v0.6.4**
+* Added Anonymous Disposable Email
+* **TODO**:
+ - RESTful API
+ - Possibility to send emails via "Anonymous Disposable Email"
+
 **v0.6.3**
 * Add mobile/phone support
 * **TODO**:
