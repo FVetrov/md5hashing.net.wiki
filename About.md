@@ -55,4 +55,10 @@ Returns to user possible variants of hash type
 * No login (you need only chat name and password)
 * free iFrame plugin
 
+#####[Anonymous Disposable Email](http://md5hashing.net/anonymous/email#main)
+* Receive emails anonymously
+* Good UI - compatible with Desktops, Tablets and Phones
+* No sign up/registration
+* No login (you need only to remember unique email address)
+
 For contacts, questions, suggestions please use - [GitHub Issues](https://github.com/FVetrov/md5hashing.net/issues)
