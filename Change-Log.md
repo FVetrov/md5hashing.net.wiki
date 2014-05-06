@@ -1,3 +1,7 @@
+**March 2014**
+ - Temporary Fix for an issue #4 
+ - Issue #4 was caused by x86 arch
+
 **v0.6.4**
 * Added Anonymous Disposable Email
 * **TODO**:
