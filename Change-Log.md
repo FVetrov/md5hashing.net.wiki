@@ -3,7 +3,7 @@
  - Issue #4 was caused by x86 arch
 
 **v0.6.4**
-* Added Anonymous Disposable Email
+* Added [Anonymous Disposable Email](http://md5hashing.net/anonymous/email#main)
 * **TODO**:
  - RESTful API
  - Possibility to send emails via "Anonymous Disposable Email"
