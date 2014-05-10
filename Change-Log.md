@@ -1,3 +1,9 @@
+**v0.6.5**
+* Add "add to DB" checkbox ( issue #3 )
+* **TODO**:
+ - RESTful API
+ - Possibility to send emails via "Anonymous Disposable Email"
+
 **March 2014**
  - Temporary Fix for an issue #4 
  - Issue #4 was caused by x86 arch
