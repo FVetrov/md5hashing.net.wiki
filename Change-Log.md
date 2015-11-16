@@ -1,3 +1,13 @@
+**v1.0.0**
+ - Completely new website
+ - Get rid of PHP
+ - Emails now supports attachments
+ - Chat uses new end-to-end encryption algorithm
+ - Crypter uses strongest available nowadays algorithm 
+ - Added QnA section for knowledge exchange about cryptography
+ - UI&UX enhancements
+ - Full SSL-cert
+
 **v0.6.5**
 * Add "add to DB" checkbox ( issue #3 )
 * **TODO**:
